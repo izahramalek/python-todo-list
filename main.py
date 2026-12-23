@@ -56,3 +56,5 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+# Application entry point for the Python To-Do List CLI
