@@ -37,3 +37,6 @@ A screenshot of the application running in the terminal:
 
 ## About
 This project was developed as a personal learning project to practice Python fundamentals, functions, modules, lists, dictionaries, file handling, JSON, and input validation.
+
+## Author
+Zahra Malek Mahmoodi — Backend Development Intern Candidate
